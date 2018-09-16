@@ -10,6 +10,7 @@ Teeme kõik võrdselt. Iga nädal teeme kodus iseseisvalt ja konsultatsiooni pra
 
 Lisasin kõik potentsiaalsed lahendusvõtted ja ülesanded mida võiksime kasutada.
 Siin on meie projekt, kus on näha millised ülesanded on To Do, In Progress ja Done: https://github.com/Viido/veebiprojekt/projects/1
+
 Lisasin ka milestoned kõikide etappide kohta.
 
 
