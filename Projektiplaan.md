@@ -16,4 +16,4 @@ Lisasin ka milestoned kõikide etappide kohta.
 
 4. Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti.
 
-Kui kõik praegused ülesanded lahendada, saab kokku 64 punkti.
+Kui kõik praegused ülesanded lahendada, saab kokku 64 punkti lahendusvõtete ja ülesannete eest + kuni 72 punkti jooksvalt tingimuste täitmise eest etappide jooksul. Kokku maksimaalselt 136 punkti.
