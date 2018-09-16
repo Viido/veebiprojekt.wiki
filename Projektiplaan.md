@@ -4,7 +4,7 @@ HTML, CSS, JavaScript, PHP või C#, SQL.
 
 2. Meeskonna ja rolli kirjeldus: Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega meeskonnas? Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt? Kes on projekti juht? Või eksperimenteerite ilma juhita? Kuidas jaotate ülesandeid? Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?
 
-Teeme kõik võrdselt. Iga nädal teeme kodus iseseisvalt ja konsultatsiooni praktikumis saame kokku ning arutame tekkinud küsimusi. Juhti ei ole kuna oleme kaheliikmeline rühm ning saame hakkama infovahetusega piisavalt hästi. Plaan on panustada piisavalt aega, et teemad omale selgeks teha - tulemus pole niivõrd oluline.
+Teeme kõik võrdselt. Iga nädal teeme kodus iseseisvalt ja konsultatsiooni praktikumis saame kokku ning arutame tekkinud küsimusi. Praegu juhti ei ole, selle osas vaatama projekti jooksul, kas oleks vaja juhti. Plaan on panustada piisavalt aega, et teemad omale selgeks teha - tulemus pole niivõrd oluline.
 
 3. Esitada esialgne tööülesannete jaotus kasutades Github tööülesannete halduslahenduse võimalusi. NB! Veenduge, et teie plaanitud ajakavasse jääks piisavalt varuaega ootamatustega tegelemiseks.
 
